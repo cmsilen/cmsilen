@@ -18,13 +18,12 @@
 
 ## `$ whoami`
 
-Computer Engineering student at the **University of Pisa**, interested in building software solutions that connect theory and real-world applications.
+Computer Engineer graduated at the **University of Pisa**, interested in building software solutions that connect theory and real-world applications.
 
 My interests include software engineering, embedded systems, computer vision, machine learning, networking and high-performance computing.
 
 - 🎓 Computer Engineering — University of Pisa
 - 💻 Software and Data Engineering experience
-- 🔬 Working on multilink solutions for ATN/IPS avionic networks
 - ⚙️ Passionate about software, hardware and problem solving
 
 ---
