@@ -108,7 +108,11 @@ My interests include software engineering, embedded systems, computer vision, ma
 ### Contribution Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=cmsilen&bg_color=0d1117&color=3fb950&line=3fb950&point=58a6ff&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity" />
+  <img
+    src="https://ghchart.rshah.org/3fb950/cmsilen"
+    alt="Carlo's GitHub Contribution Graph"
+    width="100%"
+  />
 </p>
 
 ---
